@@ -35,7 +35,7 @@
                         bindings = <
    &none &kp COLON &kp LPAR &kp RPAR &kp SQT &kp MINUS   &kp DEL &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp BSPC &none
    &none &mt LSHIFT TAB &mt LCTRL LBRC &mt LGUI RBRC &mt LALT GRAVE &kp UNDER     &kp HOME &kp NUMBER_4 &kp NUMBER_5 &kp NUMBER_6 &KP PG_UP &none
-   &none &kp ESC &kp LBKT &kp RBKT &none &kp none   &kp END   &kp NUMBER_1&kp NUMBER_2  &np NUMBER_3 &kp PG_DN &none
+   &none &kp ESC &kp LBKT &kp RBKT &none &none   &kp END   &kp NUMBER_1 &kp NUMBER_2  &np NUMBER_3 &kp PG_DN &none
                            &none &trans &none             &to 2  &none   &kp NUMBER_0
                         >;
                 };
