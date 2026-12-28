@@ -22,7 +22,7 @@
    &none &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp I     &kp O   &kp P    &none     
    &none &mt LSHIFT A &mt LCTRL S &mt LGUI D &mt LALT F &kp G   &kp H &mt RALT J &mt RGUI K &mt RCTRL L &mt RSHIFT SEMI &none     
    &none &kp Z &kp X &kp C &kp V &kp B   &kp N &kp M  &kp COMMA &kp DOT &kp FSLH &none     
-                  &none &mo 1 &kp SPACE        &kp RET &kp SPACE &kp RET
+                  &none &mo 3 &mo 1        &kp SPACE &kp BSPC &kp RET
                         >;
                 };
 
@@ -36,7 +36,7 @@
    &none &kp COLON &kp LPAR &kp RPAR &kp SQT &kp MINUS   &kp DEL &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp BSPC &none
    &none &mt LSHIFT TAB &mt LCTRL LBRC &mt LGUI RBRC &mt LALT GRAVE &kp UNDER     &kp HOME &kp NUMBER_4 &kp NUMBER_5 &kp NUMBER_6 &kp PG_UP &none
    &none &kp ESC &kp LBKT &kp RBKT &none &none   &kp END   &kp NUMBER_1 &kp NUMBER_2  &kp NUMBER_3 &kp PG_DN &none
-                           &none &trans &none             &to 2  &none   &kp NUMBER_0
+                           &none &none &trans             &to 2  &none   &kp NUMBER_0
                         >;
                 };
                 num_ctrl { //layer 2
