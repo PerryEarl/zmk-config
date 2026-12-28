@@ -47,8 +47,8 @@
 //                    |     |     |     |   | L2  |     |  0  |
                         bindings = <
    &none &kp COLON &kp LPAR &kp RPAR &kp DQT &kp MINUS   &kp DEL &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp PG_UP &none
-   &none &kp TAB &kp LBRC &kp RBRC &trans  &kp UNDERs     &kp HOME &kp NUMBER_4 &kp NUMBER_5 &kp NUMBER_6 &KP PG_DN &none
-   &none &kp ESC   &kp LBKT &kp RBKT &kp SQT &kp PIPE   &kp END   &kp NUMBER_1&kp NUMBER_2  &np NUMBER_3 &none &none
+   &none &kp TAB &kp LBRC &kp RBRC &trans  &kp UNDER     &kp HOME &kp NUMBER_4 &kp NUMBER_5 &kp NUMBER_6 &KP PG_DN &none
+   &none &kp ESC   &kp LBKT &kp RBKT &kp SQT &kp PIPE   &kp END   &kp NUMBER_1 &kp NUMBER_2  &kp NUMBER_3 &none &none
                            &kp ESC &none &none             &to 2  &none   &kp NUMBER_0
                         >;
                 };
