@@ -20,7 +20,7 @@
 //                    |     | MO1 | SPACE |   | RET | SPACE  | RET |
                         bindings = <
    &none &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp I     &kp O   &kp P    &none     
-   &none &mt LSHIFT A &mt LCTRL S &mt LGUI D &mt LALT F &kp G   &kp H &mt RALT J &mt RGUI K &mt RCTRL L &mt RSHIFT SEMI &none     
+   &none &mt LSHIFT A &mt LCTRL S &mt LGUI D &mt LALT F &kp G   &kp H &mt RALT J &mt RGUI K &mt RCTRL L &mt RSHIFT SEMI &none
    &none &kp Z &kp X &kp C &kp V &kp B   &kp N &kp M  &kp COMMA &kp DOT &kp FSLH &none     
                   &none &mo 3 &mo 1        &kp SPACE &kp BSPC &kp RET
                         >;
@@ -31,52 +31,52 @@
 // |      |  :    |  (  |  )  |  '  |  -  |   | DEL |  7  |  8  |  9  | BSPC |      |
 // |      |  TAB  |  {  |  }  |  `  |  \  |   | HOM |  4  |  5  |  6  | PGUP |      |
 // |      |  ESC  |  [  |  ]  |     |     |   | END |  1  |  2  |  3  | PGDN |      |
-//                    |     |     |     |   | L2  |     |  0  |
+//                    |     |     | TRANS |       | L2  |  0  |  .  |
                         bindings = <
    &none &kp COLON &kp LPAR &kp RPAR &kp SQT &kp MINUS   &kp DEL &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp BSPC &none
-   &none &mt LSHIFT TAB &mt LCTRL LBRC &mt LGUI RBRC &mt LALT GRAVE &kp UNDER     &kp HOME &kp NUMBER_4 &kp NUMBER_5 &kp NUMBER_6 &kp PG_UP &none
+   &none &mt LSHIFT TAB &mt LCTRL LBRC &mt LGUI RBRC &mt LALT GRAVE &kp BSLH    &kp HOME &mt RALT NUMBER_4 &mt RGUI NUMBER_5 &mt RCTRL NUMBER_6 &mt RSHIFT PG_UP &none
    &none &kp ESC &kp LBKT &kp RBKT &none &none   &kp END   &kp NUMBER_1 &kp NUMBER_2  &kp NUMBER_3 &kp PG_DN &none
-                           &none &none &trans             &to 2  &none   &kp NUMBER_0
+                           &none &none &trans             &to 2  &kp NUMBER_0   &kp DOT
                         >;
                 };
                 num_ctrl { //layer 2
 // -----------------------------------------------------------------------------------------
-// |      |  :  |  (  |  )  |  "  |  -  |   | DEL |  7  |  8  |  9  | PGUP |      |
-// |      |  TAB  |  {  |  }  |     |  _  |   | HOM |  4  |  5  |  6  | PGDN |      |
-// |      |  ESC  |  [  |  ]  |  '  |  |  |   | END |  1  |  2  |  3  |      |      |
-//                    |     |     |     |   | L2  |     |  0  |
+// |      |        |       |      |       |     |  /   |  7  |  8  |  9  | - |      |
+// |      | LSHIFT | LCTRL | LGUI | LALT  |     |  *   |  4  |  5  |  6  | + |      |
+// |      |  ESC   |       |      |       |     | DEL  |  1  |  2  |  3  | = |      |
+//                    | L0 |      | L3  |        | L4  |  0  |  .  |
                         bindings = <
-   &none &kp COLON &kp LPAR &kp RPAR &kp DQT &kp MINUS   &kp DEL &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp PG_UP &none
-   &none &kp TAB &kp LBRC &kp RBRC &trans  &kp UNDER     &kp HOME &kp NUMBER_4 &kp NUMBER_5 &kp NUMBER_6 &kp PG_DN &none
-   &none &kp ESC   &kp LBKT &kp RBKT &kp SQT &kp PIPE   &kp END   &kp NUMBER_1 &kp NUMBER_2  &kp NUMBER_3 &none &none
-                           &to 0 &none &none             &to 3  &to 4   &kp NUMBER_0
+   &none &none &none &none &none &none   &kp FSLH &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp MINUS &none
+   &none &kp LSHIFT &kp LCTRL &kp LGUI &kp LALT  &none     &kp ASTRK &kp NUMBER_4 &kp NUMBER_5 &kp NUMBER_6 &kp PLUS &none
+   &none &kp ESC   &none &none &none &none   &kp DEL &kp NUMBER_1 &kp NUMBER_2  &kp NUMBER_3 &kp EQUAL &none
+                           &to 0 &none &to 3             &to 4  &kp NUMBER_0   &kp DOT
                         >;
                 };
 
                 bt_stuff { //layer 3
 // -----------------------------------------------------------------------------------------
-// |  TAB |  1  |  2  |  3  |  4  |  5  |   |  6  |  7  |  8  |  9  |  0  | BSPC |
+// |     | F1  |  F2  |  F3  |  F4  |  F5  |   |  F6  |  F7  |  F8  |  F9  |  F10  |    |
 // | BTCLR| BT1 | BT2 | BT3 | BT4 | BT5 |   | LFT | DWN |  UP | RGT |     |      |
 // | SHFT |     |     |     |     |     |   |     |     |     |     |     |      |
-//                    | GUI |     | SPC |   | ENT |     | ALT |
+//                    | L0  |     |     |   | L4  |     |     |
                         bindings = <
-   &none    &kp F1       &kp F2       &kp F3       &kp F4       &kp F5         &kp F6   &kp F7   &kp F8 &kp F9    &kp F10 &none
+   &none &kp F1 &kp F2 &kp F3 &kp F4 &kp F5         &kp F6   &kp F7   &kp F8 &kp F9    &kp F10 &none
    &none &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &kp LEFT &kp DOWN &kp UP &kp RIGHT &kp F11 &none
    &none  &none &none &none &none &none         &none &none &none &none &kp F12 &none
-                      &to 0 &trans &none      &none  &none   &none
+                      &to 0 &none &none      &to 4  &none   &none
                         >;
                 };
                 others { //layer 4
 // -----------------------------------------------------------------------------------------
-// |  TAB |  !  |  @  |  #  |  $  |  %  |   |  ^  |  &  |  *  |  (  |  )  | BSPC |
-// | CTRL |     |     |     |     |     |   |  -  |  =  |  [  |  ]  |  \  |  `   |
-// | SHFT |     |     |     |     |     |   |  _  |  +  |  {  |  }  | "|" |  ~   |
-//                    | GUI |     | SPC |   | ENT |     | ALT |
+// |     | F1  |  F2  |  F3  |  F4  |  F5  |   |  F6  |  F7  |  F8  |  F9  |  F10  |    |
+// | BTCLR| BT1 | BT2 | BT3 | BT4 | BT5 |   | LFT | DWN |  UP | RGT |     |      |
+// | SHFT |     |     |     |     |     |   |     |     |     |     |     |      |
+//                    | L0  |     |     |   | L4  |     |     |
                         bindings = <
-   &kp  TAB  &kp EXCL &kp AT &kp HASH &kp DLLR &kp PRCNT   &kp CARET &kp AMPS  &kp ASTRK &kp LPAR &kp RPAR &kp BSPC
-   &kp LCTRL &trans   &trans &trans   &trans   &trans      &kp MINUS &kp EQUAL &kp LBKT  &kp RBKT &kp BSLH &kp GRAVE
-   &kp LSHFT &trans   &trans &trans   &trans   &trans      &kp UNDER &kp PLUS  &kp LBRC  &kp RBRC &kp PIPE &kp TILDE
-                             &to 0 &trans   &kp SPACE   &kp RET   &trans    &kp RALT
+   &none &kp F1 &kp F2 &kp F3 &kp F4 &kp F5         &kp F6   &kp F7   &kp F8 &kp F9    &kp F10 &none
+   &none &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &bt BT_SEL 3 &bt BT_SEL 4   &kp H &kp J &kp K &kp L &kp F11 &none
+   &none  &none &none &none &none &none         &none &none &none &none &kp F12 &none
+                      &to 0 &none &none      &to 3  &none   &none
                         >;
                 };
         };
