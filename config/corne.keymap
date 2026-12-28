@@ -46,7 +46,7 @@
 //                    |     |     | TRANS |       | L2  |  0  |  .  |
                         bindings = <
    &none &kp COLON &kp LPAR &kp RPAR &kp SQT &kp MINUS   &kp DEL &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp BSPC &none
-   &none &mt LSHIFT TAB &mt LCTRL LBRC &mt LGUI RBRC &mt LALT GRAVE &kp BSLH    &kp HOME &mt RALT NUMBER_4 &mt RGUI NUMBER_5 &mt RCTRL NUMBER_6 &mt RSHIFT PG_UP &none
+   &none &hm LSHIFT TAB &hm LCTRL LBRC &hm LGUI RBRC &hm LALT GRAVE &kp BSLH    &kp HOME &hm RALT NUMBER_4 &hm RGUI NUMBER_5 &hm RCTRL NUMBER_6 &hm RSHIFT PG_UP &none
    &none &kp ESC &kp LBKT &kp RBKT &none &none   &kp END   &kp NUMBER_1 &kp NUMBER_2  &kp NUMBER_3 &kp PG_DN &none
                            &none &none &trans             &to 2  &kp NUMBER_0   &kp DOT
                         >;
