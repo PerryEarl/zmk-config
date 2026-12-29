@@ -42,7 +42,7 @@
 // -----------------------------------------------------------------------------------------
 // |      |  :    |  (  |  )  |  '  |  -  |   | DEL |  7  |  8  |  9  | BSPC |      |
 // |      |  TAB  |  {  |  }  |  `  |  \  |   | HOM |  4  |  5  |  6  | PGUP |      |
-	// |      |  ESC  |  [  |  ]  |     |     |   | END |  1  |  2  |  3  | PGDN |      |
+// |      |  ESC  |  [  |  ]  |     |     |   | END |  1  |  2  |  3  | PGDN |      |
 //                    |     |     | TRANS |       | L2  |  0  |  .  |
                         bindings = <
    &none &kp COLON &kp LPAR &kp RPAR &kp SQT &kp MINUS   &kp DEL &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp BSPC &none
@@ -53,12 +53,12 @@
                 };
                 num_ctrl { //layer 2
 // -----------------------------------------------------------------------------------------
-// |      |        |       |      |       |     |  /   |  7  |  8  |  9  | - |      |
+// |      | C_VOL_UP       |       |      |       |     |  /   |  7  |  8  |  9  | - |      |
 // |      | LSHIFT | LCTRL | LGUI | LALT  |     |  *   |  4  |  5  |  6  | + |      |
 // |      |  ESC   |       |      |       |     | DEL  |  1  |  2  |  3  | = |      |
 //                    | L0 |      | L3  |        | L4  |  0  |  .  |
                         bindings = <
-   &none &none &none &none &none &none   &kp FSLH &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp MINUS &none
+   &none &kp C_VOL_UP &kp C_VOL_DN &kp C_MUTE &none &none   &kp FSLH &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp MINUS &none
    &none &kp LSHIFT &kp LCTRL &kp LGUI &kp LALT  &none     &kp ASTRK &kp NUMBER_4 &kp NUMBER_5 &kp NUMBER_6 &kp PLUS &none
    &none &kp ESC   &none &none &none &none   &kp DEL &kp NUMBER_1 &kp NUMBER_2  &kp NUMBER_3 &kp EQUAL &none
                            &to 0 &none &to 3             &to 4  &kp NUMBER_0   &kp DOT
