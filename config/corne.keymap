@@ -24,7 +24,7 @@
 		compatible = "zmk,bahavior-mod-morph";
 		#binding-cells = <0>;
 		bindings = <&kp C_MUTE>, <&kp F20>;
-		mods = <(MOD_LSFT | MOD_RSFT)>;
+		mods = <(MOD_LSFT|MOD_RSFT)>;
 		};
 	};
 
