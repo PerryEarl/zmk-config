@@ -25,7 +25,7 @@
 		#bindings-cells = <0>;
 		bindings = <&kp C_MUTE>, <&kp F20>;
 		mods = <(MOD_LSFT | MOD_RSFT)>;
-		;}
+		};
 	};
 
         keymap {
