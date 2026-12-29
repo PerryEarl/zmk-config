@@ -21,7 +21,7 @@
 		};
 		
 		mute_f20: mute_f20 {
-		compatible = "zmk,bahavior-mod-morph";
+		compatible = "zmk,behavior-mod-morph";
 		#binding-cells = <0>;
 		bindings = <&kp C_MUTE>, <&kp F20>;
 		mods = <(MOD_LSFT|MOD_RSFT)>;
