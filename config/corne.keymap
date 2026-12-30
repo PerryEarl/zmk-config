@@ -36,7 +36,7 @@
 // |      |  Q  |  W  |  E  |  R  |  T  |   |  Y  |  U   |  I  |  O  |  P  |      |
 // |      |  A  |  S  |  D  |  F  |  G  |   |  H  |  J   |  K  |  L  |  ;  |      |
 // |      |  Z  |  X  |  C  |  V  |  B  |   |  N  |  M   |  ,  |  .  |  /  |      |
-//                    |     | MO1 | SPACE |   | RET | SPACE  | RET |
+//                    |     | MO3 | MO1 |   | SPACE | BSPC  | RET |
                         bindings = <
    &none &kp Q &kp W &kp E &kp R &kp T   &kp Y &kp U  &kp I     &kp O   &kp P    &none     
    &none &hm LSHIFT A &hm LCTRL S &hm LGUI D &hm LALT F &kp G   &kp H &hm RALT J &hm RGUI K &hm RCTRL L &hm RSHIFT SEMI &none
@@ -63,11 +63,11 @@
 // |      |        |       |      |       |     |  /   |  7  |  8  |  9  | - |      |
 // |      | LSHIFT | LCTRL | LGUI | LALT  |       |  *   |  4  |  5  |  6  | + |      |
 // |      |  ESC   |       |      |       |       | DEL  |  1  |  2  |  3  | = |      |
-//                    | L0 |      |       |       | L3  |  0  |  .  |
+//                    | L0 | INS  | PRSCRN |       | L3  |  0  |  .  |
                         bindings = <
    &none &none &none &none &none &none   &kp FSLH &kp NUMBER_7 &kp NUMBER_8 &kp NUMBER_9 &kp MINUS &none
    &none &kp LSHIFT &kp LCTRL &kp LGUI &kp LALT  &none     &kp ASTRK &kp NUMBER_4 &kp NUMBER_5 &kp NUMBER_6 &kp PLUS &none
-   &none &kp ESC   &none &none &none &none   &kp DEL &kp NUMBER_1 &kp NUMBER_2  &kp NUMBER_3 &kp EQUAL &none
+   &none &kp ESC   &none &none &kp INS &kp PRSCRN   &kp DEL &kp NUMBER_1 &kp NUMBER_2  &kp NUMBER_3 &kp EQUAL &none
                            &to 0 &none &none             &to 3  &kp NUMBER_0   &kp DOT
                         >;
                 };
@@ -76,13 +76,13 @@
 // -----------------------------------------------------------------------------------------
 // |     | F1  |  F2  |  F3  |  F4  |  F5  |   |  F6  |  F7  |  F8  |  F9  |  F10  |    |
 // |     | LSHIFT | LCTRL | LGUI | LALT  |     | LFT | DWN |  UP | RGT |     |      |
-// | SHFT | BT1 | BT2 | BT3 | BT4 | BT5 |   |     |     |     |     |     |      |
-//                    | L0  |     |     |   | L4  |     |     |
+// | SHFT | MUTE | VOL-DN | VOL_UP | BRI_DN | BRI_UP |   |     |     |     |     |     |      |
+//                    | L0  |     |     |   | BT0 | BT1 | BT2 |
                         bindings = <
    &none &kp F1 &kp F2 &kp F3 &kp F4 &kp F5         &kp F6   &kp F7   &kp F8 &kp F9    &kp F10 &none
    &none &kp LSHIFT &kp LCTRL &kp LGUI &kp LALT &none   &kp LEFT &hm RALT DOWN &hm RGUI UP &hm RCTRL RIGHT &hm RSHIFT F11 &none
    &none  &mute_f20 &kp C_VOL_DN &kp C_VOL_UP &kp C_BRI_DN &kp C_BRI_UP         &none &none &none &none &kp F12 &none
-                      &to 0 &trans &trans      &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2
+                      &to 0 &none &none      &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2
                         >;
                 };
         };
